@@ -1,0 +1,5 @@
+.pgdata/
+.env
+.env.local
+.env.*.local
+scripts/local-pg.mjs
